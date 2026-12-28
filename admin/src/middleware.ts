@@ -2,12 +2,13 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { COOKIE, verifyToken } from '@/lib/auth';
 
-const PUBLIC = ['/login', '/api/auth/login', '/api/leads'];
+const PUBLIC = ['/login', '/api/auth/login'];
 
 export async function middleware(req: NextRequest): Promise<NextResponse> {
   const { pathname } = req.nextUrl;
 
-  const isPublic = PUBLIC.some((p) => pathname === p || (p === '/api/leads' && pathname.startsWith('/api/leads') && req.method === 'POST'));
+  const isLeadSubmit = pathname === '/api/leads' && (req.method === 'POST' || req.method === 'OPTIONS');
+  const isPublic = PUBLIC.includes(pathname) || isLeadSubmit;
   if (isPublic) return NextResponse.next();
 
   const token = req.cookies.get(COOKIE)?.value;

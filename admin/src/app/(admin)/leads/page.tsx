@@ -2,6 +2,8 @@ import { connectDB } from '@/lib/mongodb';
 import { Lead } from '@/lib/models/Lead';
 import Link from 'next/link';
 
+export const dynamic = 'force-dynamic';
+
 const STATUS_COLORS: Record<string, string> = {
   new:       'bg-blue-50 text-blue-700 border-blue-200',
   contacted: 'bg-yellow-50 text-yellow-700 border-yellow-200',

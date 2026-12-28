@@ -1,0 +1,11 @@
+.git
+.claude
+.astro
+.netlify
+**/node_modules
+**/dist
+**/.next
+**/.netlify
+**/.env
+**/.env.*
+docs

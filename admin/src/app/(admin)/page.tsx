@@ -3,6 +3,8 @@ import { Lead } from '@/lib/models/Lead';
 import { Project } from '@/lib/models/Project';
 import Link from 'next/link';
 
+export const dynamic = 'force-dynamic';
+
 async function getStats() {
   await connectDB();
   const [totalLeads, newLeads, recentLeads, totalProjects] = await Promise.all([

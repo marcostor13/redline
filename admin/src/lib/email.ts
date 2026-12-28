@@ -1,12 +1,12 @@
 import { Resend } from 'resend';
 import type { ILead } from '@/types';
 
-const resend = new Resend(process.env.RESEND_API_KEY!);
+const getResend = () => new Resend(process.env.RESEND_API_KEY!);
 const FROM = 'Redline Installers <noreply@redlineinstallers.com>';
 const ADMIN = process.env.ADMIN_EMAIL!;
 
 export async function sendClientConfirmation(lead: Partial<ILead>): Promise<void> {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: lead.email!,
     subject: 'Your Quote Request — Redline Installers',
@@ -41,7 +41,7 @@ export async function sendClientConfirmation(lead: Partial<ILead>): Promise<void
 }
 
 export async function sendAdminNotification(lead: Partial<ILead>): Promise<void> {
-  await resend.emails.send({
+  await getResend().emails.send({
     from: FROM,
     to: ADMIN,
     subject: `New Lead: ${lead.name} — ${lead.service}`,
