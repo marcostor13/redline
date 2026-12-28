@@ -5,8 +5,13 @@ interface BusinessAddress {
   postalCode: string;
 }
 
-// null hides the address site-wide. Set the new Florida address here once confirmed.
-export const businessAddress = null as BusinessAddress | null;
+// null hides the address site-wide. The quote email footer in admin/src/lib/email.ts repeats it.
+export const businessAddress = {
+  street: '7905 Cloverfield Circle',
+  city: 'Boca Raton',
+  region: 'FL',
+  postalCode: '33433',
+} as BusinessAddress | null;
 
 export const postalAddressSchema = businessAddress
   ? {

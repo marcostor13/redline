@@ -33,7 +33,7 @@ export async function sendClientConfirmation(lead: Partial<ILead>): Promise<void
           </p>
         </div>
         <div style="background:#0a0e13;padding:20px 32px;font-size:12px;color:#6b7280">
-          Redline Installers LLC
+          Redline Installers LLC &middot; 7905 Cloverfield Circle, Boca Raton, FL 33433
         </div>
       </div>
     `,

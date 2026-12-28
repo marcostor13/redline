@@ -2,36 +2,11 @@
 import { Picture, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 
-import palletRackWireDecking from '../assets/gallery/pallet-rack-wire-decking-aisle.jpg';
-import mezzaninePlatform from '../assets/gallery/mezzanine-platform.jpg';
-import cartonFlowPickModule from '../assets/gallery/carton-flow-pick-module-aisle.jpg';
-import selectivePalletRack from '../assets/gallery/selective-pallet-rack-aisle.jpg';
-import palletRackHighBay from '../assets/gallery/pallet-rack-high-bay-warehouse.jpg';
-import cantileverArms from '../assets/gallery/cantilever-rack-arms.jpg';
-import loadingDockGates from '../assets/gallery/loading-dock-security-gates.jpg';
-import wireMeshCage from '../assets/gallery/wire-mesh-security-cage.jpg';
-import cageDoorLockset from '../assets/gallery/security-cage-door-lockset.jpg';
-import rackBeamConnection from '../assets/gallery/rack-beam-connection-detail.jpg';
-
 interface Item { src: ImageMetadata; category: string; title: string; alt: string }
 
 // Rows are grouped so aspect ratios sum to similar widths (justified layout)
-const rows: Item[][] = [
-  [
-    { src: palletRackWireDecking, category: 'Pallet Rack', title: 'Pallet Rack with Wire Decking', alt: 'Pallet rack installation with wire mesh decking and orange beams in a warehouse aisle' },
-    { src: mezzaninePlatform, category: 'Mezzanine', title: 'Steel Mezzanine Platform', alt: 'Steel mezzanine platform with stairs and yellow safety railings in a distribution center' },
-    { src: cartonFlowPickModule, category: 'Material Handling', title: 'Carton Flow Pick Module', alt: 'Carton flow rack pick module aisle installed in a high-throughput distribution center' },
-    { src: selectivePalletRack, category: 'Pallet Rack', title: 'Selective Pallet Rack Aisle', alt: 'Long selective pallet rack aisle with blue uprights and orange beams in a warehouse' },
-    { src: palletRackHighBay, category: 'Pallet Rack', title: 'High-Bay Pallet Rack Build', alt: 'New high-bay pallet rack installation with green uprights in an empty warehouse' },
-  ],
-  [
-    { src: cantileverArms, category: 'Cantilever Rack', title: 'Cantilever Rack Arms', alt: 'Heavy-duty cantilever rack with steel arms for long material storage in a manufacturing plant' },
-    { src: loadingDockGates, category: 'Dock Equipment', title: 'Loading Dock Security Gates', alt: 'Folding steel security gates installed across warehouse loading dock doors' },
-    { src: wireMeshCage, category: 'Security Cages', title: 'Wire Mesh Security Cage', alt: 'Wire mesh partition security cage for dangerous goods storage in a warehouse' },
-    { src: cageDoorLockset, category: 'Security Cages', title: 'Cage Door Lockset', alt: 'Lever lockset installed on a chain link security cage door in a warehouse' },
-    { src: rackBeamConnection, category: 'Rack Repair', title: 'Rack Beam Connection Detail', alt: 'Bolted pallet rack beam to upright connection detail after rack repair' },
-  ],
-];
+// Empty until the client sends their own project photos; the section stays hidden meanwhile.
+const rows: Item[][] = [];
 
 const items = await Promise.all(
   rows.flat().map(async (it) => {
@@ -47,6 +22,7 @@ let idx = 0;
 const grouped = rows.map((r) => r.map(() => items[idx++]));
 ---
 
+{total > 0 && (
 <section class="gallery-section" aria-labelledby="gallery-heading">
   <div class="container">
     <div class="gallery-header" data-animate>
@@ -141,6 +117,7 @@ const grouped = rows.map((r) => r.map(() => items[idx++]));
 
   <script type="application/json" class="gallery-data" set:html={JSON.stringify(items.map(({ full, alt, title, category }) => ({ full, alt, title, category })))} />
 </section>
+)}
 
 <script>
   interface Slide { full: string; alt: string; title: string; category: string }
