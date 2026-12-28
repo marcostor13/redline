@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Hero from '../../components/Hero.astro';
 import CTASection from '../../components/CTASection.astro';
+import { postalAddressSchema } from '../../data/address';
 
 const schema = [
   {
@@ -9,19 +10,12 @@ const schema = [
     '@type': 'LocalBusiness',
     '@id': 'https://redlineinstallers.com/#business',
     name: 'Redline Installers LLC',
-    description: 'Warehouse and pallet rack installation specialists. 34+ years of experience serving Illinois, the Midwest, and all 50 states.',
+    description: 'Warehouse and pallet rack installation specialists. 45+ years of experience serving Illinois, the Midwest, and all 50 states.',
     url: 'https://redlineinstallers.com',
     telephone: '+1-630-363-7251',
     email: 'jk@redlineinstallers.com',
     foundingDate: '1990',
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: '980 N Michigan Ave Ste 1090 PMB 357073',
-      addressLocality: 'Chicago',
-      addressRegion: 'IL',
-      postalCode: '60611-4521',
-      addressCountry: 'US',
-    },
+    ...postalAddressSchema,
     areaServed: { '@type': 'Country', name: 'United States' },
     openingHoursSpecification: [
       {
@@ -41,16 +35,12 @@ const schema = [
       '@type': 'Organization',
       name: 'Redline Installers LLC',
     },
-    description: 'John Korabik has 34+ years of hands-on warehouse and pallet rack installation experience, starting as an installer in 1990.',
+    description: 'John Korabik has 45+ years of hands-on warehouse and pallet rack installation experience.',
     url: 'https://redlineinstallers.com/about/',
   },
 ];
 
 const differentiators = [
-  {
-    label: 'No Subcontractors',
-    body: 'Every crew member on your job site is trained and vetted by Redline Installers. No brokered labor, no unknown teams.',
-  },
   {
     label: 'OSHA-Compliant on Every Job',
     body: 'Full safety compliance is non-negotiable. Every installation follows OSHA and ANSI MH16.1 standards — documented and verifiable.',
@@ -64,10 +54,6 @@ const differentiators = [
     body: 'Before any commitment, we assess your facility, layout, and requirements — at no cost to you. No obligation, no sales pressure.',
   },
   {
-    label: '4-Hour Quote Response',
-    body: 'Send us your project details and receive a detailed quote within 4 business hours. We respect your timeline.',
-  },
-  {
     label: 'Warehouse Specialists Only',
     body: 'We do not take general construction work. Every dollar of revenue and every hour of training goes into warehouse and material handling expertise.',
   },
@@ -75,14 +61,14 @@ const differentiators = [
 ---
 
 <BaseLayout
-  title="About Redline Installers — 34+ Years Building America's Warehouses"
-  description="John Korabik founded Redline Installers LLC after 34 years as a warehouse installer. No subcontractors, OSHA-compliant, nationwide. Chicago, IL."
+  title="About Redline Installers — 45+ Years Building America's Warehouses"
+  description="John Korabik brings 45+ years of warehouse installation experience to every Redline Installers project. OSHA-compliant, nationwide."
   canonical="https://redlineinstallers.com/about/"
   schema={schema}
 >
 
   <Hero
-    headline="About Redline Installers — 34+ Years Building America's Warehouses"
+    headline="About Redline Installers — 45+ Years Building America's Warehouses"
     subheadline="Founded by a career installer, built for warehouses. We are specialists — not a general contractor that also does racking."
     compact={true}
   />
@@ -94,10 +80,10 @@ const differentiators = [
         <div>
           <span class="text-label-sm block mb-3" style="color: var(--color-primary);">The Founder</span>
           <h2 class="text-headline-lg mb-6" style="color: var(--color-on-surface); font-family: var(--font-display);">
-            John Korabik — 34+ Years on the Floor
+            John Korabik — 45+ Years on the Floor
           </h2>
           <p class="text-body-lg mb-5" style="color: var(--color-on-surface-muted);">
-            John Korabik started as an installer in 1990. Not a project manager who inherited a crew — an installer who spent decades on warehouse floors across the country, learning every system, every failure mode, and every shortcut that leads to a collapse.
+            John Korabik started as an installer. Not a project manager who inherited a crew — an installer who spent decades on warehouse floors across the country, learning every system, every failure mode, and every shortcut that leads to a collapse.
           </p>
           <p class="text-body-lg mb-5" style="color: var(--color-on-surface-muted);">
             He founded Redline Installers LLC to deliver the standard of work he knew was possible but rarely seen: crews that know what they're doing, documentation that holds up to inspection, and jobs that don't require callbacks.
@@ -109,20 +95,12 @@ const differentiators = [
         <div class="card card-featured">
           <div class="grid grid-cols-2 gap-6">
             <div class="text-center py-6">
-              <div class="stat-number" style="font-family: var(--font-display); font-size: 48px; font-weight: 800; color: var(--color-primary); line-height: 1;">34+</div>
+              <div class="stat-number" style="font-family: var(--font-display); font-size: 48px; font-weight: 800; color: var(--color-primary); line-height: 1;">45+</div>
               <div class="text-label-sm mt-2" style="color: var(--color-on-surface-muted);">Years Experience</div>
             </div>
             <div class="text-center py-6">
               <div class="stat-number" style="font-family: var(--font-display); font-size: 48px; font-weight: 800; color: var(--color-primary); line-height: 1;">50</div>
               <div class="text-label-sm mt-2" style="color: var(--color-on-surface-muted);">States Served</div>
-            </div>
-            <div class="text-center py-6">
-              <div class="stat-number" style="font-family: var(--font-display); font-size: 48px; font-weight: 800; color: var(--color-primary); line-height: 1;">0</div>
-              <div class="text-label-sm mt-2" style="color: var(--color-on-surface-muted);">Subcontractors Used</div>
-            </div>
-            <div class="text-center py-6">
-              <div class="stat-number" style="font-family: var(--font-display); font-size: 48px; font-weight: 800; color: var(--color-primary); line-height: 1;">4hr</div>
-              <div class="text-label-sm mt-2" style="color: var(--color-on-surface-muted);">Quote Response Time</div>
             </div>
           </div>
         </div>
@@ -139,7 +117,7 @@ const differentiators = [
           Warehouse Specialists. That's All We Do.
         </h2>
         <p class="text-body-lg mb-5" style="color: var(--color-on-surface-muted);">
-          Redline Installers is not a general contractor. We do not install drywall, manage office buildouts, or send whoever is available. We install pallet rack systems, material handling equipment, mezzanines, conveyor systems, and warehouse infrastructure — exclusively.
+          Redline Installers is not a general contractor. We do not install drywall, manage office buildouts, or send whoever is available. We install pallet rack systems, material handling equipment, mezzanines, and warehouse infrastructure — exclusively.
         </p>
         <p class="text-body-lg" style="color: var(--color-on-surface-muted);">
           That focus means every member of our team has relevant, deep experience. When you describe your project, we already know the system you're referencing, the load ratings that matter, and the OSHA standards that apply.
@@ -157,7 +135,7 @@ const differentiators = [
           What Sets Us Apart
         </h2>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {differentiators.map((item) => (
           <div class="card">
             <div class="w-2 h-8 rounded mb-4" style="background-color: var(--color-primary);"></div>
@@ -242,7 +220,7 @@ const differentiators = [
 
   <CTASection
     headline="Ready to Work with the Specialists?"
-    subheadline="Free site assessment. No commitment. Response within 4 business hours. John Korabik reviews every quote personally."
+    subheadline="Free site assessment. No commitment. John Korabik reviews every quote personally."
   />
 
 </BaseLayout>

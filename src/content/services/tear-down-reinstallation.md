@@ -6,7 +6,7 @@ icon: "🔄"
 keywords: ["rack tear down reinstallation", "pallet rack dismantling illinois", "rack relocation service", "warehouse rack removal"]
 order: 6
 metaTitle: "Pallet Rack Tear-Down & Reinstallation Illinois | Redline Installers"
-metaDescription: "Pallet rack tear-down and reinstallation in Illinois & nationwide. Safe disassembly, freight coordination, full rebuild. 34+ years experience. 630-363-7251."
+metaDescription: "Pallet rack tear-down and reinstallation in Illinois & nationwide. Safe disassembly, freight coordination, full rebuild. 45+ years experience. 630-363-7251."
 faq:
   - question: "What is included in a rack tear-down and reinstallation project?"
     answer: "Our service covers the complete cycle: pre-disassembly inventory and condition assessment, systematic tear-down with bay-by-bay component labeling, palletizing and wrapping of uprights and beams, freight coordination with licensed carriers, destination site preparation review, full reinstallation and anchoring to manufacturer specification, and a written post-installation safety inspection. We handle every step so you are not coordinating between multiple vendors."

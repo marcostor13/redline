@@ -6,7 +6,7 @@ icon: "🏢"
 keywords: ["mezzanine installation chicago", "warehouse mezzanine illinois", "structural mezzanine installers", "raised storage platform installation"]
 order: 4
 metaTitle: "Mezzanine Installation Chicago & Illinois | Redline Installers"
-metaDescription: "Structural warehouse mezzanine installation in Chicago & Illinois. Permit handling, engineering, full installation. 34+ years experience. Call 630-363-7251."
+metaDescription: "Structural warehouse mezzanine installation in Chicago & Illinois. Permit handling, engineering, full installation. 45+ years experience. Call 630-363-7251."
 faq:
   - question: "Do mezzanine installations require a building permit?"
     answer: "In most jurisdictions, yes. Structural mezzanines are classified as building additions and require a building permit, stamped engineering drawings, and a final inspection by the local authority having jurisdiction (AHJ). Redline manages the permit application process, coordinates with the structural engineer of record, and schedules the required inspections. We have experience navigating permit requirements in Chicago, the Chicago suburbs, and municipalities throughout the Midwest."
@@ -38,7 +38,6 @@ Redline Installers designs, permits, and installs structural mezzanine platforms
 - Manual pick modules and order fulfillment workstations
 - Office space over warehouse or production floor
 - Equipment rooms, battery charging stations, and maintenance areas
-- Conveyor integration for automated pick-and-pass operations
 
 ### Our Installation Process
 

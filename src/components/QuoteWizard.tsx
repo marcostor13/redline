@@ -3,11 +3,10 @@ import { useState } from 'preact/hooks';
 // ── Constants ────────────────────────────────────────────────
 
 const SERVICES = [
-  { id: 'Pallet Rack Installation',     desc: 'New rack systems — single bays to 200K sq ft builds' },
+  { id: 'Pallet Rack Installation',     desc: 'New rack systems — single bays to 1,000,000+ sq ft builds' },
   { id: 'Warehouse Relocation',         desc: 'Full tear-down, transport & reinstallation' },
   { id: 'Rack Repair & Modifications',  desc: 'ANSI-compliant repairs, upgrades & reconfigs' },
   { id: 'Mezzanine Installation',       desc: 'Structural platforms to double your usable space' },
-  { id: 'Conveyor Systems',             desc: 'Powered conveyor installation & integration' },
   { id: 'Tear-Down & Reinstallation',   desc: 'Safe disassembly and reinstall at new locations' },
   { id: 'Material Handling Systems',    desc: 'End-to-end material flow design & installation' },
 ];
@@ -78,7 +77,7 @@ function Step1({ f, setF, errors }: { f: Record<string, string>; setF: (k: strin
     <div class="qw-step">
       <div class="qw-step-header">
         <h2 class="qw-step-title">What service do you need?</h2>
-        <p class="qw-step-sub">Select the type of work you're looking for. We handle everything in-house.</p>
+        <p class="qw-step-sub">Select the type of work you're looking for.</p>
       </div>
       <div class="qw-service-grid">
         {SERVICES.map(svc => (
@@ -213,7 +212,7 @@ function Step4({ f, setF, errors }: { f: Record<string, string>; setF: (k: strin
     <div class="qw-step">
       <div class="qw-step-header">
         <h2 class="qw-step-title">Who should we contact?</h2>
-        <p class="qw-step-sub">John will personally reach out within 4 business hours.</p>
+        <p class="qw-step-sub">John will personally reach out to you.</p>
       </div>
 
       <div class="qw-row-2">
@@ -293,7 +292,7 @@ function SuccessScreen({ name, service }: { name: string; service: string }) {
       </div>
       <h2 class="qw-success-title">Request Received!</h2>
       <p class="qw-success-body">
-        Thank you, <strong>{name}</strong>. John will personally review your <strong>{service}</strong> request and contact you within 4 business hours.
+        Thank you, <strong>{name}</strong>. John will personally review your <strong>{service}</strong> request and contact you.
       </p>
       <div class="qw-success-steps">
         {[

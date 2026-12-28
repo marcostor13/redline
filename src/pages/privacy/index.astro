@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { businessAddress } from '../../data/address';
 
 const webPageSchema = {
   '@context': 'https://schema.org',
@@ -180,8 +181,7 @@ const webPageSchema = {
           <address style="font-style: normal; line-height: 1.8; color: var(--color-on-surface);">
             Redline Installers LLC<br />
             Attn: Privacy<br />
-            980 N Michigan Ave Ste 1090 PMB 357073<br />
-            Chicago, IL 60611-4521<br />
+            {businessAddress && <>{businessAddress.street}<br />{businessAddress.city}, {businessAddress.region} {businessAddress.postalCode}<br /></>}
             Email: <a href="mailto:jk@redlineinstallers.com" style="color: var(--color-primary); text-decoration: none;">jk@redlineinstallers.com</a><br />
             Phone: <a href="tel:+16303637251" style="color: var(--color-primary); text-decoration: none;">630-363-7251</a>
           </address>

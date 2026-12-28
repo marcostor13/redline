@@ -17,7 +17,7 @@ export async function sendClientConfirmation(lead: Partial<ILead>): Promise<void
           <h1 style="font-size:24px;margin:0 0 8px">Thanks, ${lead.name}!</h1>
           <p style="color:#4b5563;margin:0 0 24px">
             We received your quote request for <strong>${lead.service}</strong> in ${lead.city}, ${lead.state}.
-            A member of our team will reach out within 4 business hours.
+            A member of our team will reach out shortly.
           </p>
           <div style="background:#f7f8f9;border:1px solid #e5e7ea;padding:24px;margin-bottom:24px">
             <p style="margin:0 0 4px;font-size:13px;color:#6b7280;text-transform:uppercase;letter-spacing:.05em">Your request summary</p>
@@ -33,7 +33,7 @@ export async function sendClientConfirmation(lead: Partial<ILead>): Promise<void
           </p>
         </div>
         <div style="background:#0a0e13;padding:20px 32px;font-size:12px;color:#6b7280">
-          Redline Installers LLC &bull; 980 N Michigan Ave Ste 1090, Chicago IL 60611
+          Redline Installers LLC
         </div>
       </div>
     `,

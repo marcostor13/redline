@@ -3,7 +3,7 @@ import { Picture, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 
 import palletRackWireDecking from '../assets/gallery/pallet-rack-wire-decking-aisle.jpg';
-import mezzanineSpiralConveyor from '../assets/gallery/mezzanine-spiral-conveyor.jpg';
+import mezzaninePlatform from '../assets/gallery/mezzanine-platform.jpg';
 import cartonFlowPickModule from '../assets/gallery/carton-flow-pick-module-aisle.jpg';
 import selectivePalletRack from '../assets/gallery/selective-pallet-rack-aisle.jpg';
 import palletRackHighBay from '../assets/gallery/pallet-rack-high-bay-warehouse.jpg';
@@ -19,7 +19,7 @@ interface Item { src: ImageMetadata; category: string; title: string; alt: strin
 const rows: Item[][] = [
   [
     { src: palletRackWireDecking, category: 'Pallet Rack', title: 'Pallet Rack with Wire Decking', alt: 'Pallet rack installation with wire mesh decking and orange beams in a warehouse aisle' },
-    { src: mezzanineSpiralConveyor, category: 'Mezzanine & Conveyor', title: 'Mezzanine with Spiral Conveyor', alt: 'Steel mezzanine platform with yellow safety railings and spiral conveyor in a distribution center' },
+    { src: mezzaninePlatform, category: 'Mezzanine', title: 'Steel Mezzanine Platform', alt: 'Steel mezzanine platform with stairs and yellow safety railings in a distribution center' },
     { src: cartonFlowPickModule, category: 'Material Handling', title: 'Carton Flow Pick Module', alt: 'Carton flow rack pick module aisle installed in a high-throughput distribution center' },
     { src: selectivePalletRack, category: 'Pallet Rack', title: 'Selective Pallet Rack Aisle', alt: 'Long selective pallet rack aisle with blue uprights and orange beams in a warehouse' },
     { src: palletRackHighBay, category: 'Pallet Rack', title: 'High-Bay Pallet Rack Build', alt: 'New high-bay pallet rack installation with green uprights in an empty warehouse' },

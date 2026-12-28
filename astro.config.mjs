@@ -12,7 +12,6 @@ export default defineConfig({
     sitemap({
       changefreq: 'weekly',
       priority: 0.7,
-      filter: (page) => !page.includes('/tools/rack-inspection'),
       serialize: (item) => {
         if (item.url === 'https://redlineinstallers.com/') {
           return { ...item, priority: 1.0, changefreq: 'weekly' };

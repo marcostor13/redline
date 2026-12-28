@@ -1,19 +1,19 @@
 ---
 title: "Pallet Rack Installation"
 description: "Professional pallet rack installation for warehouses, distribution centers, and manufacturing facilities across Illinois, the Midwest, and nationwide."
-shortDesc: "New pallet rack systems installed right the first time — from single bays to 200K sq ft full builds."
+shortDesc: "New pallet rack systems installed right the first time — from single bays to 1,000,000+ sq ft full builds."
 icon: "🏗️"
 keywords: ["pallet rack installation illinois", "pallet rack installers chicago", "warehouse rack installation midwest", "selective pallet rack install"]
 order: 1
 metaTitle: "Pallet Rack Installation Illinois & Midwest | Redline Installers LLC"
-metaDescription: "Professional pallet rack installation in Illinois, Midwest & nationwide. 34+ years experience. Selective, drive-in, push-back & more. Free site assessment."
+metaDescription: "Professional pallet rack installation in Illinois, Midwest & nationwide. 45+ years experience. Selective, drive-in, push-back & more. Free site assessment."
 faq:
   - question: "How long does pallet rack installation take?"
     answer: "A typical installation of 500–1,000 pallet positions takes 2–5 days with a professional crew. Larger builds (5,000+ positions) are typically scheduled in phases to minimize warehouse downtime."
   - question: "Do you install racks in active warehouses?"
     answer: "Yes. We regularly work nights and weekends to install around active operations. We coordinate with your team to section off safe work zones without shutting down your facility."
   - question: "What rack brands do you install?"
-    answer: "We install all major brands including Steel King, Interlake Mecalux, Ridg-U-Rak, Frazier, Unarco, and most others. We can also recommend the right supplier for your application and budget."
+    answer: "We install most major brands including Steel King, Interlake Mecalux, Ridg-U-Rak, Frazier, and Unarco. We can also recommend the right supplier for your application and budget."
   - question: "Is a permit required for pallet rack installation?"
     answer: "In most jurisdictions, a building permit is required for new rack installations above a certain height or square footage. We handle the permit application process as part of our service."
   - question: "What is included in a Redline rack installation?"
@@ -22,7 +22,7 @@ faq:
 
 ## Professional Pallet Rack Installation — Illinois, Midwest & Nationwide
 
-Redline Installers LLC has been installing pallet rack systems for warehouses, distribution centers, and manufacturing facilities for over 34 years. We handle everything from single-aisle repairs to complete 200,000 sq ft warehouse builds.
+Redline Installers LLC brings over 45 years of experience installing pallet rack systems for warehouses, distribution centers, and manufacturing facilities. We handle everything from single-aisle repairs to complete 1,000,000+ sq ft warehouse builds.
 
 ### What We Install
 

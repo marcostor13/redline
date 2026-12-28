@@ -6,7 +6,7 @@ icon: "🚛"
 keywords: ["warehouse relocation services", "warehouse moving company illinois", "rack relocation midwest", "industrial warehouse relocation"]
 order: 2
 metaTitle: "Warehouse Relocation Services Illinois & Midwest | Redline Installers"
-metaDescription: "Professional warehouse relocation in Illinois & Midwest. Rack tear-down, freight coordination & reinstallation. 34+ years experience. Call 630-363-7251."
+metaDescription: "Professional warehouse relocation in Illinois & Midwest. Rack tear-down, freight coordination & reinstallation. 45+ years experience. Call 630-363-7251."
 faq:
   - question: "How long does a warehouse relocation take?"
     answer: "Timeline depends on your rack inventory size and the distance between facilities. A 10,000 sq ft system typically takes 3–5 days for tear-down and 3–5 days for reinstallation at the new site, with freight transit in between. We build a detailed project schedule during the site assessment phase so you have firm dates before any work begins."
@@ -20,7 +20,7 @@ faq:
 
 ## Professional Warehouse Relocation — Illinois, Midwest & Nationwide
 
-Moving a warehouse is one of the most operationally complex projects a distribution or manufacturing company can undertake. A poorly managed relocation means weeks of lost productivity, damaged rack components, and a chaotic reinstallation that creates safety hazards. Redline Installers has managed facility relocations for over 34 years — from single-aisle moves within the same building to multi-facility consolidations spanning several states.
+Moving a warehouse is one of the most operationally complex projects a distribution or manufacturing company can undertake. A poorly managed relocation means weeks of lost productivity, damaged rack components, and a chaotic reinstallation that creates safety hazards. Redline Installers brings over 45 years of experience to facility relocations — from single-aisle moves within the same building to multi-facility consolidations spanning several states.
 
 ### What We Do
 

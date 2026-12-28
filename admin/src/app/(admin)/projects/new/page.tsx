@@ -11,7 +11,6 @@ const SERVICES = [
   'Warehouse Relocation',
   'Rack Repair & Modifications',
   'Mezzanine Installation',
-  'Conveyor Systems',
   'Tear-Down & Reinstallation',
   'Material Handling Systems',
 ];
@@ -21,7 +20,6 @@ const SERVICE_SLUGS: Record<string, string> = {
   'Warehouse Relocation': 'warehouse-relocation',
   'Rack Repair & Modifications': 'rack-repair-modifications',
   'Mezzanine Installation': 'mezzanine-installation',
-  'Conveyor Systems': 'conveyor-systems',
   'Tear-Down & Reinstallation': 'tear-down-reinstallation',
   'Material Handling Systems': 'material-handling-systems',
 };

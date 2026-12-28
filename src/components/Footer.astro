@@ -1,10 +1,11 @@
 ---
+import { businessAddress } from '../data/address';
+
 const services = [
   { href: '/services/pallet-rack-installation/', label: 'Pallet Rack Installation' },
   { href: '/services/warehouse-relocation/', label: 'Warehouse Relocation' },
   { href: '/services/rack-repair-modifications/', label: 'Rack Repair & Modifications' },
   { href: '/services/mezzanine-installation/', label: 'Mezzanine Installation' },
-  { href: '/services/conveyor-systems/', label: 'Conveyor Systems' },
   { href: '/services/tear-down-reinstallation/', label: 'Tear-Down & Reinstallation' },
   { href: '/services/material-handling-systems/', label: 'Material Handling Systems' },
 ];
@@ -14,7 +15,6 @@ const company = [
   { href: '/service-area/', label: 'Service Area' },
   { href: '/contact/', label: 'Contact' },
   { href: '/quote/', label: 'Request a Quote' },
-  { href: '/tools/rack-inspection/', label: 'AI Rack Inspector' },
 ];
 const industries = [
   { href: '/industries/warehousing/', label: 'Warehousing' },
@@ -41,9 +41,11 @@ const industries = [
         <div class="footer-contact">
           <a href="tel:+16303637251" class="footer-phone">630-363-7251</a>
           <a href="mailto:jk@redlineinstallers.com" class="footer-email">jk@redlineinstallers.com</a>
-          <address class="footer-address">
-            980 N Michigan Ave Ste 1090 PMB 357073<br>Chicago, IL 60611-4521
-          </address>
+          {businessAddress && (
+            <address class="footer-address">
+              {businessAddress.street}<br />{businessAddress.city}, {businessAddress.region} {businessAddress.postalCode}
+            </address>
+          )}
         </div>
       </div>
 

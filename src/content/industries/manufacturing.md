@@ -18,7 +18,7 @@ faq:
 
 ## Rack & Storage Installation for Manufacturing Facilities
 
-Manufacturing facilities present installation challenges that pure warehouses do not: production equipment that cannot be moved, floor utilities and drainage that limit anchor placement, overhead crane systems that restrict rack height, and active production lines that cannot be stopped for facility work. Redline Installers has navigated these constraints for over 34 years — installing raw material storage, WIP rack systems, and finished goods infrastructure in manufacturing environments across Illinois and the Midwest.
+Manufacturing facilities present installation challenges that pure warehouses do not: production equipment that cannot be moved, floor utilities and drainage that limit anchor placement, overhead crane systems that restrict rack height, and active production lines that cannot be stopped for facility work. Redline Installers brings over 45 years of experience navigating these constraints — installing raw material storage, WIP rack systems, and finished goods infrastructure in manufacturing environments across Illinois and the Midwest.
 
 ### Storage Systems for Manufacturing Operations
 

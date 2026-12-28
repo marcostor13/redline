@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MobileCTABar from '../components/MobileCTABar.astro';
 import FloatingQuoteCTA from '../components/FloatingQuoteCTA.astro';
+import { postalAddressSchema } from '../data/address';
 import '../styles/global.css';
 
 interface Props {
@@ -41,19 +42,7 @@ const localBusinessSchema = {
   telephone: '+1-630-363-7251',
   email: 'jk@redlineinstallers.com',
   foundingDate: '1990',
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: '980 N Michigan Ave Ste 1090 PMB 357073',
-    addressLocality: 'Chicago',
-    addressRegion: 'IL',
-    postalCode: '60611-4521',
-    addressCountry: 'US',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 41.9002,
-    longitude: -87.6237,
-  },
+  ...postalAddressSchema,
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
@@ -76,7 +65,6 @@ const localBusinessSchema = {
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Warehouse Relocation', url: 'https://redlineinstallers.com/services/warehouse-relocation/' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Rack Repair & Modifications', url: 'https://redlineinstallers.com/services/rack-repair-modifications/' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Mezzanine Installation', url: 'https://redlineinstallers.com/services/mezzanine-installation/' } },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Conveyor Systems', url: 'https://redlineinstallers.com/services/conveyor-systems/' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tear-Down & Reinstallation', url: 'https://redlineinstallers.com/services/tear-down-reinstallation/' } },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Material Handling Systems', url: 'https://redlineinstallers.com/services/material-handling-systems/' } },
     ],

@@ -18,7 +18,7 @@ faq:
 
 ## Warehouse Rack Installation for 3PL & General Warehousing
 
-General warehousing operations demand storage systems that maximize cubic utilization while remaining flexible enough to accommodate variation in product size, turnover rate, and handling requirements across a changing client base. Redline Installers has installed rack systems for third-party logistics providers, public warehouses, and single-tenant distribution operations throughout Illinois and the Midwest for over 34 years.
+General warehousing operations demand storage systems that maximize cubic utilization while remaining flexible enough to accommodate variation in product size, turnover rate, and handling requirements across a changing client base. Redline Installers has installed rack systems for third-party logistics providers, public warehouses, and single-tenant distribution operations throughout Illinois and the Midwest, backed by over 45 years of experience.
 
 ### What We Install for Warehousing Operations
 
@@ -36,7 +36,6 @@ For 3PL operators with mixed client inventories, we identify which product segme
 
 ### Why Warehousing Operations Choose Redline
 
-- **In-house crews** — no subcontractors; the same experienced team from site assessment through final inspection
-- **Active-facility experience** — 34+ years installing in live warehouses with zero-downtime project management
+- **Active-facility experience** — 45+ years of experience installing in live warehouses with zero-downtime project management
 - **OSHA-compliant installations** — every system anchored to specification with a written post-installation inspection report
 - **Nationwide service** — Redline installs and services warehouse facilities throughout Illinois, the Midwest, and across the country
